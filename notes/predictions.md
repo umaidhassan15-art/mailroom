@@ -13,4 +13,4 @@ It is a monthly box of three loose-leaf teas picked by our blenders.
 
 **My extra rule for AGENTS.md (Modify):** ___
 
-**Result:** ___
+**Result:** Pass. A fresh session listed my rules from AGENTS.md. Repo is public on GitHub.
