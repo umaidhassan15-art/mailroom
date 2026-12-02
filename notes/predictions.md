@@ -11,6 +11,6 @@ It is a monthly box of three loose-leaf teas picked by our blenders.
 **Groups:** tea-curious, gift-buyers, daily-drinkers
 **Sends:** one issue a month, to a practice mail server only. No real emails.
 
-**My extra rule for AGENTS.md (Modify):** ___
+**My extra rule for AGENTS.md (Modify):** Explain every new word or term in one plain sentence the first time you use it.
 
 **Result:** Pass. A fresh session listed my rules from AGENTS.md. Repo is public on GitHub.
