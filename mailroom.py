@@ -29,7 +29,16 @@ def count_by_group(path: str) -> dict[str, int]:
 
 
 def count_consented(path: str) -> int:
-    return 0
+    text = Path(path).read_text(encoding="utf-8")
+    count = 0
+    for line in text.split("\n"):
+        line = line.strip()
+        if line == "":
+            continue
+        consent = line.split(",")[5]
+        if consent != "consent" and consent != "":
+            count = count + 1
+    return count
 
 
 if __name__ == "__main__":
@@ -38,5 +47,6 @@ if __name__ == "__main__":
         counts = count_by_group(PATH)
         for group in counts:
             print(group + ":", counts[group])
+        print("Gave consent:", count_consented(PATH))
     else:
         print("Usage: uv run mailroom.py subscribers")
