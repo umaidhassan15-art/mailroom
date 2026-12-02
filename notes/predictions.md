@@ -14,3 +14,9 @@ It is a monthly box of three loose-leaf teas picked by our blenders.
 **My extra rule for AGENTS.md (Modify):** Explain every new word or term in one plain sentence the first time you use it.
 
 **Result:** Pass. A fresh session listed my rules from AGENTS.md. Repo is public on GitHub.
+
+
+## Step 1 · Count your subscribers
+
+**Prediction:** Total: 24. tea-curious: 8, gift-buyers: 8, daily-drinkers: 8.
+**Result:** ___
