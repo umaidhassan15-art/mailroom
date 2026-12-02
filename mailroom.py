@@ -1,4 +1,7 @@
+import sys
 from pathlib import Path
+
+PATH = "data/subscribers.csv"
 
 
 def read_groups(path: str) -> list[str]:
@@ -23,3 +26,13 @@ def count_by_group(path: str) -> dict[str, int]:
     for group in read_groups(path):
         counts[group] = counts.get(group, 0) + 1
     return counts
+
+
+if __name__ == "__main__":
+    if len(sys.argv) > 1 and sys.argv[1] == "subscribers":
+        print("Total:", count_total(PATH))
+        counts = count_by_group(PATH)
+        for group in counts:
+            print(group + ":", counts[group])
+    else:
+        print("Usage: uv run mailroom.py subscribers")
