@@ -28,6 +28,10 @@ def count_by_group(path: str) -> dict[str, int]:
     return counts
 
 
+def count_consented(path: str) -> int:
+    return 0
+
+
 if __name__ == "__main__":
     if len(sys.argv) > 1 and sys.argv[1] == "subscribers":
         print("Total:", count_total(PATH))
